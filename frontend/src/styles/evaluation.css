@@ -1,0 +1,58 @@
+.evaluation-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f6fa;
+}
+
+.evaluation-card {
+  width: 450px;
+  background: white;
+  padding: 32px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.evaluation-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.evaluation-card input,
+.evaluation-card select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.evaluation-card button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.vectors-section {
+  margin-top: 32px;
+}
+
+.sort-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.vectors-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vectors-section th,
+.vectors-section td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
